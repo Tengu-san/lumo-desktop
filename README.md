@@ -32,6 +32,7 @@ computer and your tools, with your approval:
 | macOS | Universal (Apple silicon and Intel) `.dmg` |
 | Windows | `.msi` and `-setup.exe` installer |
 | Linux | `.deb` and `.rpm`, for Ubuntu 22.04+ and Fedora 40+ |
+| Linux (Arch) | Community-maintained AUR packages: [`lumo-bin`](https://aur.archlinux.org/packages/lumo-bin) (repackaged `.deb`) and [`lumo`](https://aur.archlinux.org/packages/lumo) (built from source) |
 
 ## Architecture
 
